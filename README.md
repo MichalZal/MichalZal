@@ -1,217 +1,241 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101114,100:FF6B20&height=220&section=header&text=Michał%20Zalewski&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Development%20%7C%20Engineering%20%7C%20Automation&descAlignY=58&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:18181B,100:FF6B20&height=240&section=header&text=Michał%20Zalewski&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20%2F%20Engineering%20%2F%20Business&descAlignY=58&descSize=16"/>
 
-<a href="https://github.com/MichalZal">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF6B20&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Industrial+Automation;Building+Bravena;Turning+Ideas+Into+Digital+Products" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1500&color=FF6B20&center=true&vCenter=true&width=650&lines=I+build.+I+automate.+I+innovate.;Turning+ideas+into+digital+products.;Engineering+beyond+the+screen." />
 
 <br/>
 
 <a href="mailto:michal.3zalewski@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-FF6B20?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET'S_CONNECT-FF6B20?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/MichalZal">
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Based_in-Poland-18181B?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MichalZal&style=flat-square&color=ff6b20&label=PROFILE+VIEWS"/>
+**Connecting software, engineering and business.**
+
+<img src="https://komarev.com/ghpvc/?username=MichalZal&color=ff6b20&style=flat-square&label=PROFILE+VIEWS"/>
 
 </div>
 
----
+<br/>
 
-## 01 / About Me
+## ⚡ What I do
 
-I'm Michał, a Full-Stack Developer and industrial automation professional based in Poland.
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+<img src="https://skillicons.dev/icons?i=nextjs" width="55"/>
+<h3>Software Development</h3>
+Modern, scalable web applications.<br/>
+From concept to deployment.
+</td>
+<td width="50%" align="center">
+<img src="https://skillicons.dev/icons?i=arduino" width="55"/>
+<h3>Industrial Automation</h3>
+PLC, HMI and industrial networks.<br/>
+Engineering real-world solutions.
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="https://cdn.simpleicons.org/stripe/FF6B20" width="55"/>
+<h3>E-commerce</h3>
+Digital commerce experiences.<br/>
+Payments, logistics and automation.
+</td>
+<td width="50%" align="center">
+<img src="https://cdn.simpleicons.org/googleanalytics/FF6B20" width="55"/>
+<h3>Digital Growth</h3>
+Technical SEO and digital strategy.<br/>
+Technology that drives business.
+</td>
+</tr>
+</table>
 
-I combine modern software development with hands-on engineering experience, building digital products and solving real-world technical challenges.
+<br/>
 
-- Developing modern web applications and e-commerce platforms.
-- Building **Bravena** — a digital brand focused on web development and online growth.
-- Working with industrial automation, electrical systems and fiber-optic infrastructure.
-- Interested in software architecture, artificial intelligence and business development.
-- Focused on continuous learning, performance and practical solutions.
-
-> Build with purpose. Learn continuously. Execute with precision.
-
----
-
-## 02 / Professional Experience
-
-### Software & Digital Solutions
-
-- Full-stack web application development
-- E-commerce architecture and payment integrations
-- Database design and authentication systems
-- API development and third-party integrations
-- UI/UX design and responsive interfaces
-- Technical SEO and website optimization
-
-### Industrial Automation & Engineering
-
-- Industrial electrical systems and underground mining infrastructure
-- PLC programming and Structured Text
-- WAGO controllers and industrial communication
-- HMI configuration and visualization
-- Modbus TCP and industrial Ethernet
-- Fiber-optic splicing, diagnostics and OTDR measurements
-- Electrical measurements and technical documentation
-
-**Qualifications:** G1 electrical qualifications up to 30 kV — operation, supervision and measurements.
-
----
-
-## 03 / Technology Stack
+## 🛠️ My digital toolbox
 
 <div align="center">
 
-### Frontend Development
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,sass,html,css&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,sass&theme=dark"/>
 
-### Backend & Databases
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,supabase,firebase&theme=dark&perline=9"/>
+**Backend & Infrastructure**
 
-### Infrastructure & Development Tools
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,supabase,aws,vercel&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,aws,vscode,postman&theme=dark&perline=9"/>
+<br/><br/>
 
-### Payments & Integrations
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark"/>
+
+<br/><br/>
+
+**Integrations**
 
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
-<img src="https://img.shields.io/badge/InPost-FFCC00?style=for-the-badge&logoColor=black"/>
-<img src="https://img.shields.io/badge/Resend-18181B?style=for-the-badge&logo=resend&logoColor=white"/>
+<img src="https://img.shields.io/badge/InPost-FFCC00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Resend-18181B?style=for-the-badge&logo=resend"/>
 <img src="https://img.shields.io/badge/REST_API-FF6B20?style=for-the-badge"/>
 
-### Industrial Automation
+</div>
 
-<img src="https://img.shields.io/badge/WAGO-6DB33F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CODESYS-B71C1C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Structured_Text-18181B?style=for-the-badge"/>
+<br/>
+
+## 🚀 Currently building
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,100:FF6B20&height=110&text=BRAVENA.&fontSize=45&fontColor=FFFFFF&desc=Bold%20ideas.%20Powerful%20digital%20experiences.&descSize=14&descAlignY=78&fontAlignY=38"/>
+
+<br/>
+
+**Building digital experiences that move businesses forward.**
+
+<img src="https://img.shields.io/badge/Web_Development-18181B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/E--commerce-FF6B20?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SEO-18181B?style=for-the-badge"/>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38251C,100:987052&height=110&text=Odrzańska%20Kawa&fontSize=32&fontColor=FFFFFF&desc=From%20coffee%20beans%20to%20digital%20commerce.&descSize=13&descAlignY=78&fontAlignY=38"/>
+
+<br/>
+
+**Full-stack commercial e-commerce platform.**
+
+<img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,postgres,tailwind&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Payments-Stripe-635BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Logistics-InPost-FFCC00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Email-Resend-18181B?style=flat-square"/>
+
+<br/><br/>
+
+<a href="https://odrzanskakawa.com">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-FF6B20?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+## ⚙️ Engineering beyond the screen
+
+<div align="center">
+
+<table width="100%">
+<tr>
+<td align="center" width="25%">
+<h2>PLC</h2>
+WAGO<br/>CODESYS
+</td>
+<td align="center" width="25%">
+<h2>HMI</h2>
+Visualization<br/>Control systems
+</td>
+<td align="center" width="25%">
+<h2>30 kV</h2>
+Electrical<br/>Qualifications
+</td>
+<td align="center" width="25%">
+<h2>OTDR</h2>
+Fiber optics<br/>Diagnostics
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/Industrial_Ethernet-18181B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Modbus_TCP-FF6B20?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HMI-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fiber_Optics-18181B?style=for-the-badge"/>
-
-</div>
-
----
-
-## 04 / Featured Projects
-
-### Bravena
-
-**Digital products. Modern technology. Business growth.**
-
-A digital brand focused on building high-quality websites, e-commerce platforms and online growth solutions.
-
-- Custom web development
-- E-commerce solutions
-- Technical SEO
-- Digital marketing
-- Modern UI/UX design
-
-`Next.js` `TypeScript` `Tailwind CSS` `SEO`
-
-### Odrzańska Pracownia Kawy
-
-**Full-stack e-commerce platform for a specialty coffee roastery.**
-
-A commercial e-commerce project combining modern design with integrated business infrastructure.
-
-- Product catalog and shopping cart
-- Stripe payment integration
-- InPost parcel locker integration
-- Customer authentication and account management
-- PostgreSQL database and Supabase infrastructure
-- Transactional emails and order management
-- Responsive design and technical SEO
-
-`Next.js` `TypeScript` `Supabase` `Stripe` `InPost` `Resend`
-
-[View project →](https://odrzanskakawa.com)
-
----
-
-## 05 / Selected Open Source Projects
-
-| Project | Description | Technology |
-| :--- | :--- | :--- |
-| [Medium Clone](https://github.com/MichalZal/Medium-Clone-Typescript) | Content publishing platform with CMS integration | Next.js, TypeScript, Sanity |
-| [Instagram Clone](https://github.com/MichalZal/Instagram-Clone) | Social media application with image uploads | Next.js, Firebase |
-| [ReQuote](https://github.com/MichalZal/ReQuote) | Quote publishing and commenting platform | JavaScript |
-| [React Food Order](https://github.com/MichalZal/React-FooDord) | Food ordering application | React, Context API |
-| [Redux Cart](https://github.com/MichalZal/ReduxCart) | Shopping cart and state management | React, Redux |
-
----
-
-## 06 / GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MichalZal&show_icons=true&hide_border=true&bg_color=101114&title_color=FF6B20&icon_color=FF6B20&text_color=E4E4E7&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MichalZal&layout=compact&hide_border=true&bg_color=101114&title_color=FF6B20&text_color=E4E4E7"/>
+<img src="https://img.shields.io/badge/Structured_Text-18181B?style=for-the-badge"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MichalZal&hide_border=true&background=101114&ring=FF6B20&fire=FF6B20&currStreakLabel=FF6B20&sideLabels=E4E4E7&dates=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+**Hands-on experience in industrial and underground mining infrastructure.**
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MichalZal&bg_color=101114&color=E4E4E7&line=FF6B20&point=FFFFFF&area=true&area_color=FF6B20&hide_border=true"/>
+G1 · Operation · Supervision · Electrical measurements
 
 </div>
 
----
+<br/>
 
-## 07 / Beyond the Code
-
-```typescript
-const michal = {
-  location: "Poland",
-  disciplines: [
-    "Software Development",
-    "Industrial Automation",
-    "Electrical Engineering"
-  ],
-  currentlyBuilding: "Bravena",
-  interests: [
-    "Artificial Intelligence",
-    "Neuroscience",
-    "Business & Technology",
-    "Calisthenics",
-    "Running",
-    "Personal Development"
-  ],
-  languages: {
-    polish: "Native",
-    english: "Advanced",
-    german: "Basic"
-  },
-  mindset: "Continuous improvement"
-};
-```
-
----
+## 📂 Selected repositories
 
 <div align="center">
 
-### Let's build something meaningful.
+<a href="https://github.com/MichalZal/Medium-Clone-Typescript">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MichalZal&repo=Medium-Clone-Typescript&bg_color=0D1117&title_color=FF6B20&text_color=C9D1D9&icon_color=FF6B20&border_color=30363D"/>
+</a>
+<a href="https://github.com/MichalZal/Instagram-Clone">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MichalZal&repo=Instagram-Clone&bg_color=0D1117&title_color=FF6B20&text_color=C9D1D9&icon_color=FF6B20&border_color=30363D"/>
+</a>
+<a href="https://github.com/MichalZal/ReQuote">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MichalZal&repo=ReQuote&bg_color=0D1117&title_color=FF6B20&text_color=C9D1D9&icon_color=FF6B20&border_color=30363D"/>
+</a>
+<a href="https://github.com/MichalZal/ReduxCart">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MichalZal&repo=ReduxCart&bg_color=0D1117&title_color=FF6B20&text_color=C9D1D9&icon_color=FF6B20&border_color=30363D"/>
+</a>
 
-Open to professional collaborations, ambitious projects and new technical challenges.
+</div>
+
+<br/>
+
+## 📊 Always building. Always learning.
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MichalZal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF6B20&icon_color=FF6B20&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MichalZal&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF6B20&text_color=C9D1D9"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MichalZal&bg_color=0D1117&color=C9D1D9&line=FF6B20&point=FFFFFF&area=true&area_color=FF6B20&hide_border=true"/>
+
+</div>
+
+<br/>
+
+## 🧠 Beyond technology
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Neuroscience-18181B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-FF6B20?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Business-18181B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Calisthenics-FF6B20?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Running-18181B?style=for-the-badge"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h2>Great things start with a conversation.</h2>
+
+Open to ambitious projects and professional collaborations.
+
+<br/><br/>
 
 <a href="mailto:michal.3zalewski@gmail.com">
-  <img src="https://img.shields.io/badge/GET_IN_TOUCH-FF6B20?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING-FF6B20?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101114,100:FF6B20&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:FF6B20&height=120&section=footer"/>
 
 </div>
